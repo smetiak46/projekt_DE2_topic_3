@@ -200,5 +200,12 @@ a zobrazovať namerané hodnoty na OLED displeji
 </table>
 
 <p> odkaz na kód pro modul GPS: <a href="codes/GPS_test.py">NEO-6M_test</a></p>
+
+<h2> 3.týždeň </h2>
+<p> prepojenie classov jednotlivých modulov do spoločného kódu, bugfixing </p>
+<p> do budúcna v pláne odstániť druhý OLED displej a použiť encoder tlačítko pre výpis všetkých výsledkov na jeden OLED displej </p>
+
+<p> odkaz na kód pro modul GPS: <a href="codes/GPS_test.py">NEO-6M_test</a></p>
+
   
 
