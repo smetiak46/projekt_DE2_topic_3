@@ -156,10 +156,11 @@ class GPS:
             if len(data_split) < 7:
                 return None
 
-            # Check GPS fix
             if data_split[6] == "0":
                 return None
 
+            fix = data_split[6]
+            
             latitude = data_split[2]
             latitude_dir = data_split[3]
 
@@ -179,7 +180,7 @@ class GPS:
                 longitude_dir
             )
 
-            return latitude, longitude
+            return latitude, longitude, fix
 
         except (ValueError, IndexError):
             return None
@@ -364,12 +365,13 @@ while True:
 
     if coords is not None:
 
-        latitude, longitude = coords
+        latitude, longitude, fix = coords
 
-        oled_2.write_OLED_2(
-            latitude,
-            longitude
-        )
+        if fix > 0: 
+            oled_2.write_OLED_2(
+                latitude,
+                longitude
+            )
 
         print(
             "Latitude:", latitude,
