@@ -97,15 +97,6 @@ a zobrazovať namerané hodnoty na OLED displeji
     <li> Programovacie prostredie - Thonny, VSC </li>
 </ul>
 
-<h1> Popis výsledného produktu </h1>
-<p align="justify"> 
-    Projekt predstavuje meraciu jednotku: GPS a IMU senzor, postavený na mikrokontroléri Raspberry Pi Pico a programovaný v jazyku MicroPython 3.
-    Zariadenie využíva senzor MPU6050, ktorý komunikáciou cez I2C meria uhlovú rýchlosť gyroskopom a zrýchlenie akcelerometrom v troch osiach.
-    GPS modul NEO-6M komunikuje s mikrokontrolérom cez UART a poskytuje informácie o aktuálnej polohe zariadenia vrátane zemepisnej šírky a dĺžky.
-    Namerané údaje sa zobrazujú na OLED displeji, pričom používateľ môže pomocou tlačidla prepínať medzi tromi obrazovkami – gyroskopom, akcelerometrom a GPS.
-    Na každej obrazovke sa zároveň zobrazuje stav GPS signálu, ktorý informuje o tom, či má modul platný GPS fix.
-    V prípade nedostupného GPS signálu zariadenie zobrazí upozornenie namiesto neplatných súradníc. </p>
-
 <h1> Použité moduly </h1>
 
 <h2>MPU6050</h2>
@@ -192,6 +183,15 @@ a zobrazovať namerané hodnoty na OLED displeji
     <th>SDA</th>
   </tr>
 </table>
+
+<h1> Popis výsledného produktu </h1>
+<p align="justify"> 
+    Projekt predstavuje meraciu jednotku: GPS a IMU senzor, postavený na mikrokontroléri Raspberry Pi Pico a programovaný v jazyku MicroPython 3.
+    Zariadenie využíva senzor MPU6050, ktorý komunikáciou cez I2C meria uhlovú rýchlosť gyroskopom a zrýchlenie akcelerometrom v troch osiach.
+    GPS modul NEO-6M komunikuje s mikrokontrolérom cez UART a poskytuje informácie o aktuálnej polohe zariadenia vrátane zemepisnej šírky a dĺžky.
+    Namerané údaje sa zobrazujú na OLED displeji, pričom používateľ môže pomocou tlačidla prepínať medzi tromi obrazovkami – gyroskopom, akcelerometrom a GPS.
+    Na každej obrazovke sa zároveň zobrazuje stav GPS signálu, ktorý informuje o tom, či má modul platný GPS fix.
+    V prípade nedostupného GPS signálu zariadenie zobrazí upozornenie namiesto neplatných súradníc. </p>
 
 <h1> Progres projektu </h1>
 
