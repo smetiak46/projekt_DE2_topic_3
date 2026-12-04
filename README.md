@@ -98,7 +98,8 @@ a zobrazovať namerané hodnoty na OLED displeji
 </ul>
 
 <h1> Popis výsledného produktu </h1>
-<p> Projekt predstavuje meraciu jednotku: GPS a IMU senzor, postavený na mikrokontroléri Raspberry Pi Pico a programovaný v jazyku MicroPython 3.
+<p align="justify"> 
+    Projekt predstavuje meraciu jednotku: GPS a IMU senzor, postavený na mikrokontroléri Raspberry Pi Pico a programovaný v jazyku MicroPython 3.
     Zariadenie využíva senzor MPU6050, ktorý komunikáciou cez I2C meria uhlovú rýchlosť gyroskopom a zrýchlenie akcelerometrom v troch osiach.
     GPS modul NEO-6M komunikuje s mikrokontrolérom cez UART a poskytuje informácie o aktuálnej polohe zariadenia vrátane zemepisnej šírky a dĺžky.
     Namerané údaje sa zobrazujú na OLED displeji, pričom používateľ môže pomocou tlačidla prepínať medzi tromi obrazovkami – gyroskopom, akcelerometrom a GPS.
