@@ -195,7 +195,7 @@ class OLED:
         self.oled.fill(0)
 
         self.oled.text("GYRO", 0, 0)
-        self.oled.text(self.gps_status_text(gps_status), 75, 0)
+        self.oled.text(self.gps_status_text(gps_status), 65, 0)
 
         self.oled.text("X: {:.1f} deg/s".format(x_deg), 0, 20)
         self.oled.text("Y: {:.1f} deg/s".format(y_deg), 0, 35)
@@ -209,7 +209,7 @@ class OLED:
         self.oled.fill(0)
 
         self.oled.text("ACC", 0, 0)
-        self.oled.text(self.gps_status_text(gps_status), 75, 0)
+        self.oled.text(self.gps_status_text(gps_status), 65, 0)
 
         self.oled.text("X: {:.1f} m/s2".format(Ax), 0, 20)
         self.oled.text("Y: {:.1f} m/s2".format(Ay), 0, 35)
@@ -223,7 +223,7 @@ class OLED:
         self.oled.fill(0)
 
         self.oled.text("GPS", 0, 0)
-        self.oled.text(self.gps_status_text(gps_status), 75, 0)
+        self.oled.text(self.gps_status_text(gps_status), 65, 0)
 
         self.oled.text("LAT:", 0, 20)
         self.oled.text("{:.5f}".format(latitude), 30, 20)
@@ -239,10 +239,8 @@ class OLED:
         self.oled.fill(0)
 
         self.oled.text("GPS", 0, 0)
-        self.oled.text("GPS: OFF", 75, 0)
+        self.oled.text("GPS: OFF", 65, 0)
         self.oled.text("NO GPS FIX", 0, 25)
-        self.oled.text("Waiting for signal...", 0, 45)
-
         self.oled.show()
 
 oled = OLED()
