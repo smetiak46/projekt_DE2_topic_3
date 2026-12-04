@@ -205,7 +205,10 @@ a zobrazovať namerané hodnoty na OLED displeji
 <p> prepojenie classov jednotlivých modulov do spoločného kódu, bugfixing </p>
 <p> do budúcna v pláne odstániť druhý OLED displej a použiť encoder tlačítko pre výpis všetkých výsledkov na jeden OLED displej </p>
 
-<p> odkaz na kód pro modul GPS: <a href="codes/model_button.py">GPS_IMU modul</a></p>
+<p> odkaz na kód pro modul GPS: <a href="codes/GPS_IMU_senzor_testing.py">GPS_IMU modul</a></p>
 
-  
+<h2> 4.týždeň </h2>
+<p> vylepšenie výsledného modulu z hľadiska inžinierskeho a ekonomického hľadiska </p>
+<p> testovanie výsledného produktu, natočenie krátkeho ukážkového videa </p>
+<p> odkaz na kód pro modul GPS: <a href="codes/model_button.py">GPS_IMU modul</a></p>
 
