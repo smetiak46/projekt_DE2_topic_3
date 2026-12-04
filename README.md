@@ -2,7 +2,7 @@
 
 <h1>Úvod</h1>
 
-<p>
+<p align="justify">
 Projekt GPS and IMU sensor unit je zameraný na vytvorenie senzorovej jednotky
 pomocou mikropočítača Raspberry Pi Pico. Jednotka pozostáva z GPS modulu
 NEO-6M, senzora MPU6050 a OLED displeja s rozlíšením 128x64. Cieľom projektu 
