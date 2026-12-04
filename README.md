@@ -41,7 +41,7 @@ a zobrazovať namerané hodnoty na OLED displeji
   <tr>
     <td>2</td>
     <td>GPS Module</td>
-    <td>u-blox NEO-6M</td>
+    <td>NEO-6M</td>
     <td>1</td>
     <td> GPS signál, latitude a longitude </td>
   </tr>
