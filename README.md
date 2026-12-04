@@ -140,8 +140,8 @@ a zobrazovať namerané hodnoty na OLED displeji
 <h3> Použité vstupy/výstupy </h3>
 <table>
 <tr>
-    <th>IN</th>
     <th>3V3</th>
+    <th>PIN36</th>
   </tr>
   <tr>
     <th>GND</th>
