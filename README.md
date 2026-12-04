@@ -22,11 +22,79 @@ a zobrazovať namerané hodnoty na OLED displeji
     <li>zobrazenie výsledných údajov na OLED displeji.</li>
 </ul>
 
+<h1> Použité komponenty </h1>
+<table>
+  <tr>
+    <th>č.</th>
+    <th>Kopmonent</th>
+    <th>Model</th>
+    <th>Množstvo</th>
+    <th>Funckia</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Microcontroller</td>
+    <td>Raspberry Pi Pico W</td>
+    <td>1</td>
+    <td> Hlavná riadiaca jednotka </td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>GPS Module</td>
+    <td>u-blox NEO-6M</td>
+    <td>1</td>
+    <td> GPS signál, latitude a longitude </td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Gyroscope &amp; Accelerometer</td>
+    <td>MPU-6050 (GY-521)</td>
+    <td>1</td>
+    <td> Meranie uhlovej rýchlosti a zrýchlenia </td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>OLED Display</td>
+    <td>SSD1306 (I2C, 128x64)</td>
+    <td>1</td>
+    <td> Zobrazovanie nameraných dát </td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Breadboard</td>
+    <td>400/830 tie-points</td>
+    <td>1</td>
+    <td> Uloženie komponentov </td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Wires</td>
+    <td>Dupont</td>
+    <td>1 set</td>
+    <td> Prepájanie komponentov </td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>USB Cable</td>
+    <td>Micro-USB</td>
+    <td>1</td>
+    <td> Napájanie </td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Button</td>
+    <td>Unknown</td>
+    <td>1</td>
+    <td> Prepínanie medzi výsledkami na OLEDe </td>
+  </tr>
+</table>
+
+
 <h1> Použitý software </h1>
 
 <ul>
-    <li> Programovací jazyk - MicroPython </li>
-    <li> Použité knižnice -  </li>
+    <li> Programovací jazyk - MicroPython 3 </li>
+    <li> Použité knižnice -  time, machine, sh1106 </li>
     <li> Programovacie prostredie - Thonny, VSC </li>
 </ul>
 
