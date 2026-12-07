@@ -106,7 +106,7 @@ a zobrazovať namerané hodnoty na OLED displeji
     <li> senzor zodpovedný za meranie zrýchlenia (akcelerometer) a uhlovú rýchlosť (gyroskop) v troch rozmeroch </li>
 </ul>
 
-<img src="fotky/MPU6050.png">
+<img src="fotky/mpu6050.png">
 
 <h3> Použité vstupy/výstupy </h3>
 <table>
@@ -210,7 +210,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 <img src="fotky/block_schem.png">
 
 <h3> Schéma zapojenia - koncept </h3>
-<img src="fotky/schema_zapojenia_koncept.png">
+<img src="fotky/schem_zap_final.png">
 
 <h2> 2.týždeň </h2>
 
