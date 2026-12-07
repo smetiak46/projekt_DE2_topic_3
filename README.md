@@ -206,10 +206,10 @@ a zobrazovať namerané hodnoty na OLED displeji
     <li>Nádvorník - GPS modul NEO-6M</li>
 </ul>
 
-<h3> Blokové schéma - koncept </h3>
-<img src="fotky/block_schem.png">
+<h3> Blokové schéma </h3>
+<img src="fotky/blok.png">
 
-<h3> Schéma zapojenia - koncept </h3>
+<h3> Schéma zapojenia </h3>
 <img src="fotky/schem_zap_final.png">
 
 <h2> 2.týždeň </h2>
