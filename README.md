@@ -245,7 +245,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 
 <h4> Akcelerometer </h4>
 
-<p> odkaz na kód pre modul akcelereometru:  <a href="codes/MPU_acc.py">MPU_acc</a> </p>
+<p> odkaz na kód pre modul akcelerometru:  <a href="codes/MPU_acc.py">MPU_acc</a> </p>
 
 <h4> Gyroskop </h4>
 
