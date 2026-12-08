@@ -1,5 +1,6 @@
 from machine import Pin, UART
 from time import sleep
+from math import atan2, sin, cos, radians, degrees
 
 class GPS():
     def __init__(self, TX, RX):
@@ -26,6 +27,7 @@ class GPS():
             if len(data_split) < 7:
                 return None
 
+            # Check GPS fix
             if data_split[6] == "0":
                 return None
 
@@ -60,8 +62,48 @@ class GPS():
 
         return decimal
     
+    def get_direction(self, wait_time=15):
+        first = None
+
+        while first is None:
+            first = self.print_coords()
+            sleep(0.1)
+
+        print("First position:", first)
+
+        sleep(wait_time)
+
+        second = None
+
+        while second is None:
+            second = self.print_coords()
+            sleep(0.1)
+
+        print("Second position:", second)
+
+        lat1, lon1 = first
+        lat2, lon2 = second
+
+        lat1 = radians(lat1)
+        lat2 = radians(lat2)
+        lon1 = radians(lon1)
+        lon2 = radians(lon2)
+
+        delta_lon = lon2 - lon1
+
+        x = sin(delta_lon) * cos(lat2)
+
+        y = cos(lat1) * sin(lat2) - sin(lat1) * cos(lat2) * cos(delta_lon)
+
+        bearing = degrees(atan2(x, y))
+
+        bearing = (bearing + 360) % 360
+
+        return bearing
+    
 if __name__ == "__main__":
     gps = GPS(0, 1)
+    print("test")
     
     try:
         while True:
