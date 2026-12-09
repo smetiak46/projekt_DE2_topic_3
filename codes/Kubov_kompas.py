@@ -2,6 +2,7 @@
 import time
 from machine import I2C, Pin, UART
 from sh1106 import SH1106_I2C
+from math import atan2, sin, cos, radians, degrees
 
 # ==================================================
 # I2C INITIALIZATION
