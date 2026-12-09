@@ -151,6 +151,64 @@ class GPS:
             decimal *= -1
 
         return decimal
+    def get_average_position(self, readings=5):
+        latitudes = []
+        longitudes = []
+
+        while len(latitudes) < readings:
+            coords = self.print_coords()
+
+            if coords:
+                latitude, longitude = coords
+
+                latitudes.append(latitude)
+                longitudes.append(longitude)
+
+            sleep(0.1)
+
+        avg_latitude = sum(latitudes) / readings
+        avg_longitude = sum(longitudes) / readings
+
+        return avg_latitude, avg_longitude
+    
+    def get_direction(self, wait_time=15):
+        first = None
+
+        while first is None:
+            first = self.get_average_position()
+            sleep(0.1)
+
+        print("First position:", first)
+
+        sleep(wait_time)
+
+        second = None
+
+        while second is None:
+            second = self.get_average_position()
+            sleep(0.1)
+
+        print("Second position:", second)
+
+        lat1, lon1 = first
+        lat2, lon2 = second
+
+        lat1 = radians(lat1)
+        lat2 = radians(lat2)
+        lon1 = radians(lon1)
+        lon2 = radians(lon2)
+
+        delta_lon = lon2 - lon1
+
+        x = sin(delta_lon) * cos(lat2)
+
+        y = cos(lat1) * sin(lat2) - sin(lat1) * cos(lat2) * cos(delta_lon)
+
+        bearing = degrees(atan2(x, y))
+
+        bearing = (bearing + 360) % 360
+
+        return bearing
 
 gps = GPS(TX=0, RX=1)
 
