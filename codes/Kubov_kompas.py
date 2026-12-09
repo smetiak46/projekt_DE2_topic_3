@@ -467,6 +467,8 @@ class OLED:
 
         self.oled.text("Walk straight", 0, 20)
 
+        self.oled.show()
+
 
 oled = OLED()
 
@@ -479,9 +481,8 @@ oled = OLED()
 # 1 = Accelerometer
 # 2 = GPS
 # 3 = Compass
-# 4 = calibration
 
-screen = 4
+oled.show_calibration()
 
 # ==================================================
 # CALIBRATION AND INITIALIZATION
@@ -598,8 +599,5 @@ while True:
         oled.show_compass(
             heading, direction
         )
-
-    elif screen == 4:
-        oled.show_calibration()
 
     time.sleep(0.1)
