@@ -99,7 +99,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 
 <h2>Softvér</h2>
 
-<p>Firmvér je napísaný v jazyku <strong>MicroPython</strong> pre Raspberry Pi Pico a zabezpečuje čítanie senzorov, výpočet orientácie (dead-reckoning), zobrazovanie dát na OLED displeji a ukladanie záznamov do CSV súboru.</p>
+<p> Zabezpečuje čítanie senzorov, výpočet orientácie, zobrazovanie dát na OLED displeji a ukladanie záznamov do CSV súboru.</p>
 
 <table>
   <thead>
@@ -137,11 +137,6 @@ a zobrazovať namerané hodnoty na OLED displeji
     </tr>
   </tbody>
 </table>
-
-<h3>Potrebná knižnica</h3>
-<ul>
-  <li><a href="https://github.com/robert-hh/SH1106"><code>sh1106.py</code></a> — ovládač pre OLED displej (je potrebné nahrať do dosky spolu so súborom <code>main.py</code>).</li>
-</ul>
 
 <h1> Použité moduly </h1>
 
