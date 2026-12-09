@@ -288,3 +288,8 @@ a zobrazovať namerané hodnoty na OLED displeji
 <p> testovanie výsledného produktu, natočenie krátkeho ukážkového videa </p>
 <p> odkaz na kód pro modul GPS: <a href="codes/model_button.py">GPS_IMU modul</a></p>
 
+<h2> 5. týždeň </h2>
+<p> pridanie kompasu, otestovanie doplneného prototypu </p>
+<img src="fotky/zapojenie_DE2.png">
+
+
