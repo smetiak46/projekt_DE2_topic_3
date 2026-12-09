@@ -519,6 +519,8 @@ while True:
 
     # ESTIMATE COMPASS HEADING
 
+    print("Go in a straight line")
+    
     heading = compass.estimate_heading(z_deg)
 
     direction = compass.get_direction()
