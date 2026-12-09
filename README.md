@@ -327,7 +327,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 <p>Odkaz na videa s ukázkou funkcí:</p>
 <p><a href="https://youtube.com/shorts/mJeFgjIj0lU?feature=share">Ukázka kalibrace kompasu (záznam kamerou)</a></p>
 <p><a href="https://youtu.be/Qgl6I2n3dpU">Ukázka kalibrace kompasu (záznam obrazovky)</a></p>
-<p><a href="https://youtu.be/N0T4_ouDMfM">Ukázka sledovače tras</a></p>
+<p><a href="https://youtu.be/2AlyGHyeIIc">Ukázka sledovače tras</a></p>
 
 
 
