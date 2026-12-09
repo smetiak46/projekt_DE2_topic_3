@@ -274,12 +274,12 @@ class GPS:
             coords = self.print_coords()
 
             if coords:
-                latitude, longitude = coords
+                latitude, longitude, fix = coords
 
                 latitudes.append(latitude)
                 longitudes.append(longitude)
 
-            sleep(0.1)
+            time.sleep(0.1)
 
         avg_latitude = sum(latitudes) / readings
         avg_longitude = sum(longitudes) / readings
@@ -291,17 +291,17 @@ class GPS:
 
         while first is None:
             first = self.get_average_position()
-            sleep(0.1)
+            time.sleep(0.1)
 
         print("First position:", first)
 
-        sleep(wait_time)
+        time.sleep(wait_time)
 
         second = None
 
         while second is None:
             second = self.get_average_position()
-            sleep(0.1)
+            time.sleep(0.1)
 
         print("Second position:", second)
 
