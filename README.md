@@ -323,7 +323,9 @@ a zobrazovať namerané hodnoty na OLED displeji
     
 </table>
 
-<p> odkaz na kód pre finálny prototyp: <a href="codes/Kubov_kompas.py">GPS_IMU modul final</a></p>
+<p> odkaz na kód pre prototyp doplnený o kompas: <a href="codes/Kubov_kompas.py">GPS_IMU modul + kompas</a></p>
+<p> odkaz na kód pre prototyp doplnený o sledovač trasy: <a href="codes/Kubov_kompas.py">GPS_IMU modul + kompas</a></p>
+
 <p>Odkaz na videa s ukázkou funkcí:</p>
 <p><a href="https://youtube.com/shorts/mJeFgjIj0lU?feature=share">Ukázka kalibrace kompasu (záznam kamerou)</a></p>
 <p><a href="https://youtu.be/Qgl6I2n3dpU">Ukázka kalibrace kompasu (záznam obrazovky)</a></p>
