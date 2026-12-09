@@ -368,7 +368,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 <p> odkaz na kód pre prototyp doplnený o sledovač trasy: <a href="codes/gps_mapa.py">GPS_IMU modul + kompas</a></p>
 
 <p>Odkaz na videa s ukázkou funkcí:</p>
-https://github.com/GPS-and-IMU-sensor-unit/raw/main/fotky/ukaz_video_.mp4
+<p><a href="https://youtube.com/shorts/gseoNyuvweM">Ukážka GPS-IMU</a></p>
 <p><a href="https://youtube.com/shorts/mJeFgjIj0lU?feature=share">Ukázka kalibrace kompasu (záznam kamerou)</a></p>
 <p><a href="https://youtu.be/Qgl6I2n3dpU">Ukázka kalibrace kompasu (záznam obrazovky)</a></p>
 <p><a href="https://youtu.be/2AlyGHyeIIc">Ukázka sledovače tras</a></p>
