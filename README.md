@@ -291,6 +291,38 @@ a zobrazovať namerané hodnoty na OLED displeji
 <h2> 5. týždeň </h2>
 <p> pridanie kompasu, otestovanie doplneného prototypu </p>
 <img src="fotky/zapojenie_DE2.jpg">
+
+<table>
+    <th>farba káblu</th>
+    <th>čo to je</th>
+  </tr>
+  <tr>
+    <th>čierna</th>
+    <th>GND</th>
+  </tr>
+  <tr>
+    <th>modrá</th>
+    <th>SCL</th>
+  </tr>
+   <tr>
+    <th>zelená</th>
+    <th>SDA</th>
+  </tr>
+  <tr>
+    <th>žltá</th>
+    <th>RX</th>
+  </tr>
+   <tr>
+    <th>oranžová</th>
+    <th>TX</th>
+  </tr>
+   <tr>
+    <th>červená</th>
+    <th>VCC (3V3)</th>
+  </tr>
+    
+</table>
+
 <p> odkaz na kód pre finálny prototyp: <a href="codes/Kubov_kompas.py">GPS_IMU modul final</a></p>
 
 
