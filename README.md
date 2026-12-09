@@ -294,7 +294,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 
 <table>
     <th>farba káblu</th>
-    <th>čo to je</th>
+    <th>zapojený pin</th>
   </tr>
   <tr>
     <th>čierna</th>
