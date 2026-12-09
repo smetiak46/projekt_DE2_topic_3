@@ -291,5 +291,7 @@ a zobrazovať namerané hodnoty na OLED displeji
 <h2> 5. týždeň </h2>
 <p> pridanie kompasu, otestovanie doplneného prototypu </p>
 <img src="fotky/zapojenie_DE2.jpg">
+<p> odkaz na kód pre finálny prototyp: <a href="codes/Kubov_kompas.py">GPS_IMU modul</a></p>
+
 
 
