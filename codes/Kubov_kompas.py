@@ -460,9 +460,28 @@ class OLED:
 
         self.oled.show()
 
+    def show_calibration(self):
+        self.oled.fill(0)
+
+        self.oled.text("Calibrating", 0, 0)
+
+        self.oled.text("Walk straight", 0, 20)
+
 
 oled = OLED()
 
+
+# ==================================================
+# DISPLAY SCREEN
+# ==================================================
+
+# 0 = Gyroscope
+# 1 = Accelerometer
+# 2 = GPS
+# 3 = Compass
+# 4 = calibration
+
+screen = 4
 
 # ==================================================
 # CALIBRATION AND INITIALIZATION
@@ -480,18 +499,7 @@ mpu_gyro.calibrate(samples=200)
 
 compass = Compass(gps.get_direction())
 
-
-# ==================================================
-# DISPLAY SCREEN
-# ==================================================
-
-# 0 = Gyroscope
-# 1 = Accelerometer
-# 2 = GPS
-# 3 = Compass
-
 screen = 0
-
 
 # ==================================================
 # MAIN PROGRAM
@@ -590,5 +598,8 @@ while True:
         oled.show_compass(
             heading, direction
         )
+
+    elif screen == 4:
+        oled.show_calibration()
 
     time.sleep(0.1)
