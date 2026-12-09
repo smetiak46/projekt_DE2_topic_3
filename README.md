@@ -97,6 +97,52 @@ a zobrazovať namerané hodnoty na OLED displeji
     <li> Programovacie prostredie - Thonny, VSC </li>
 </ul>
 
+<h2>Softvér</h2>
+
+<p>Firmvér je napísaný v jazyku <strong>MicroPython</strong> pre Raspberry Pi Pico a zabezpečuje čítanie senzorov, výpočet orientácie (dead-reckoning), zobrazovanie dát na OLED displeji a ukladanie záznamov do CSV súboru.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Modul / Trieda</th>
+      <th>Funkcia</th>
+      <th>Popis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>MPU_gyro</code> &amp; <code>MPU_ACC</code></td>
+      <td>Ovládač IMU</td>
+      <td>Komunikuje s MPU6050 cez I2C (<code>0x68</code>), vykoná úvodnú kalibráciu gyroskopu (200 vzoriek) a prevádza surové dáta na <code>deg/s</code> a <code>m/s²</code>.</td>
+    </tr>
+    <tr>
+      <td><code>GPS</code></td>
+      <td>Poloha a azimut</td>
+      <td>Spracúva NMEA správy <code>$GPGGA</code>/<code>$GNGGA</code> cez UART (<code>9600 baud</code>), prevádza súradnice na desatinné stupne a vypočíta počiatočný azimut z dvoch spriemerovaných pozícií.</td>
+    </tr>
+    <tr>
+      <td><code>Compass</code></td>
+      <td>Odhad smeru</td>
+      <td>Integruje dáta z osi Z gyroskopu (<code>time.ticks_ms()</code>) od počiatočného GPS azimutu a určuje aktuálny uhol natočenia a svetovú stranu.</td>
+    </tr>
+    <tr>
+      <td><code>OLED</code> &amp; <code>PushButton</code></td>
+      <td>Používateľské rozhranie</td>
+      <td>Zobrazuje živú telemetriu na displeji SH1106 (<code>0x3C</code>) a prepína medzi 4 obrazovkami (<strong>GYRO</strong>, <strong>ACC</strong>, <strong>GPS</strong>, <strong>COMPASS</strong>) pomocou tlačidla na pine <code>GP15</code>.</td>
+    </tr>
+    <tr>
+      <td><code>GPSLogger</code></td>
+      <td>Zaznamenávanie dát</td>
+      <td>Ukladá časovú značku, súradnice, azimut, svetovú stranu a zrýchlenie do súboru <code>gps_log.csv</code> pri každom platnom GPS fixe.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Potrebná knižnica</h3>
+<ul>
+  <li><a href="https://github.com/robert-hh/SH1106"><code>sh1106.py</code></a> — ovládač pre OLED displej (je potrebné nahrať do dosky spolu so súborom <code>main.py</code>).</li>
+</ul>
+
 <h1> Použité moduly </h1>
 
 <h2>MPU6050</h2>
