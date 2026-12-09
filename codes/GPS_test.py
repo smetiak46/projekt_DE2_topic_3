@@ -62,11 +62,31 @@ class GPS():
 
         return decimal
     
+    def get_average_position(self, readings=5):
+        latitudes = []
+        longitudes = []
+
+        while len(latitudes) < readings:
+            coords = self.print_coords()
+
+            if coords:
+                latitude, longitude = coords
+
+                latitudes.append(latitude)
+                longitudes.append(longitude)
+
+            sleep(0.1)
+
+        avg_latitude = sum(latitudes) / readings
+        avg_longitude = sum(longitudes) / readings
+
+        return avg_latitude, avg_longitude
+    
     def get_direction(self, wait_time=15):
         first = None
 
         while first is None:
-            first = self.print_coords()
+            first = self.get_average_position()
             sleep(0.1)
 
         print("First position:", first)
@@ -76,7 +96,7 @@ class GPS():
         second = None
 
         while second is None:
-            second = self.print_coords()
+            second = self.get_average_position()
             sleep(0.1)
 
         print("Second position:", second)
@@ -115,5 +135,6 @@ if __name__ == "__main__":
                 print("Latitude:", latitude , "Longitude:", longitude)
 
             sleep(0.1)
+            print(gps.get_direction(),"°")
     except KeyboardInterrupt:
         print("Code stopped")
