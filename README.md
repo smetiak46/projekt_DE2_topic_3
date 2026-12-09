@@ -290,6 +290,6 @@ a zobrazovať namerané hodnoty na OLED displeji
 
 <h2> 5. týždeň </h2>
 <p> pridanie kompasu, otestovanie doplneného prototypu </p>
-<img src="fotky/zapojenie_DE2.png">
+<img src="fotky/zapojenie_DE2.jpg">
 
 
